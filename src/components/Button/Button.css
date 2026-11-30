@@ -1,0 +1,23 @@
+.common_button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.common_button.primary {
+    background-color: #000000;
+    color: white;
+}
+
+.common_button.secundary {
+    background-color: #333;
+    color: white;
+}
+
+.common_button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+

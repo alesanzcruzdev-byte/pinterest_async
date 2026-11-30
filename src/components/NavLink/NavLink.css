@@ -1,0 +1,27 @@
+.nav_link {
+    list-style: none;
+    border-radius: 25px;
+}
+
+.nav_link a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    padding: 15px 50px;
+    display: inline-block;
+    transition: color 0.2s ease;
+    text-align: center;
+    gap: 10px;
+    border-radius: 45px;
+}
+
+.nav_link a:hover {
+    background-color: rgb(245, 243, 243);
+}
+
+.nav_link.active a {
+    color: white;
+    font-weight: bold;
+    background-color: black;
+    
+}
+

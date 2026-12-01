@@ -35,7 +35,7 @@ export const Header = () => {
     const search = document.createElement("input");
     search.classList.add("search");
     search.type = "search";
-    search.placeholder = "Buscar";
+    search.placeholder = "Encuentrta ideas, personas y mucho más";
     search.setAttribute("aria-label", "Buscar");
 
     searchContainer.append(searchIcon, search);

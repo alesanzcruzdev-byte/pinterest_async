@@ -1,0 +1,83 @@
+.card {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 40px;
+    break-inside: avoid;
+}
+
+.card_imgavatar {
+    position: relative;
+
+
+}
+
+.card_image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 25px;
+}
+
+.card_avatar {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.card_name {
+    text-align: center;
+    margin-top: 45px;
+    margin-bottom: 5px;
+}
+
+.card_date {
+    text-align: center;
+    margin: 0;
+}
+
+.date_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.card_upload {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .card_avatar {
+        width: 50px;
+        height: 50px;
+        bottom: -25px;
+    }
+
+    .card_name {
+        margin-top: 30px;
+        font-size: 12px;
+    }
+
+    .card_date {
+        font-size: 11px;
+    }
+
+    .card_upload {
+        width: 14px;
+        height: 14px;
+    }
+
+    .card {
+        margin-bottom: 25px;
+    }
+}
